@@ -1,0 +1,6 @@
+{
+  "name": "Cigarette Delivery Scheduling System",
+  "description": "B2B distribution management system for tobacco distributors to schedule orders, dispatch drivers, track brand inventories, and manage delivery statuses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
